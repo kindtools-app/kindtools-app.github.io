@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kindtools – small, free Windows tools</title>
+<meta name="description" content="Kindtools makes small, free Windows utilities with no ads and no telemetry. Quick Pair: one-click Bluetooth and audio switching from the tray.">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<style>
+  :root {
+    --bg: #f6f7f9; --surface: #ffffff; --text: #1b1d21; --muted: #5b6270; --border: #e2e5ea;
+    --accent: #0f6cbd; --accent-text: #ffffff; --heart: #d13438;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #16181c; --surface: #202329; --text: #eef0f3; --muted: #a3aab6; --border: #2f333b;
+      --accent: #4cc2ff; --accent-text: #0b1a24; --heart: #ff6b6b;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 16px/1.55 "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system, sans-serif;
+  }
+  a { color: var(--accent); }
+  .wrap { max-width: 960px; margin: 0 auto; padding: 0 24px; }
+  header { padding: 56px 0 24px; }
+  .brand { font-size: 15px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin: 0 0 12px; }
+  h1 { font-size: clamp(30px, 5vw, 44px); line-height: 1.15; margin: 0 0 12px; font-weight: 600; }
+  .lead { font-size: 19px; color: var(--muted); max-width: 640px; margin: 0; }
+  .card {
+    background: var(--surface); border: 1px solid var(--border); border-radius: 12px;
+    padding: 32px; margin: 32px 0; display: grid; grid-template-columns: 1fr 260px; gap: 32px; align-items: center;
+  }
+  @media (max-width: 760px) { .card { grid-template-columns: 1fr; } .shot { max-width: 260px; } }
+  .app-title { display: flex; align-items: center; gap: 14px; margin-bottom: 8px; }
+  .app-title img { width: 56px; height: 56px; border-radius: 12px; }
+  h2 { font-size: 26px; margin: 0; font-weight: 600; }
+  .tag { color: var(--muted); margin: 0 0 16px; }
+  ul.features { padding-left: 20px; margin: 0 0 24px; }
+  ul.features li { margin: 4px 0; }
+  .buttons { display: flex; flex-wrap: wrap; gap: 10px; }
+  .btn {
+    display: inline-block; padding: 10px 18px; border-radius: 8px; text-decoration: none; font-weight: 600;
+    border: 1px solid var(--border); color: var(--text); background: transparent;
+  }
+  .btn.primary { background: var(--accent); color: var(--accent-text); border-color: var(--accent); }
+  .btn.soon { color: var(--muted); cursor: default; }
+  .shot img { width: 100%; height: auto; display: block; }
+  .shot .light { display: none; }
+  @media (prefers-color-scheme: light) { .shot .dark { display: none; } .shot .light { display: block; } }
+  .small { font-size: 14px; color: var(--muted); }
+  .principles { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin: 8px 0 40px; }
+  .principles div { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 18px 20px; }
+  .principles b { display: block; margin-bottom: 4px; }
+  .principles span { color: var(--muted); font-size: 15px; }
+  .support { text-align: center; padding: 8px 0 48px; }
+  .support .heart { color: var(--heart); }
+  footer { border-top: 1px solid var(--border); padding: 20px 0 40px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <p class="brand">Kindtools</p>
+    <h1>Small Windows tools that save you a few clicks.</h1>
+    <p class="lead">Free, light and to the point. No ads, no accounts, no telemetry.</p>
+  </header>
+
+  <section class="card" id="quick-pair">
+    <div>
+      <div class="app-title">
+        <img src="assets/quick-pair.png" alt="">
+        <h2>Quick Pair</h2>
+      </div>
+      <p class="tag">One-click Bluetooth and audio switching from the Windows tray.</p>
+      <ul class="features">
+        <li>Connect or disconnect Bluetooth headphones and speakers with one click</li>
+        <li>Switch playback and recording devices, with volume sliders and mute</li>
+        <li>Battery levels, favorites, renamed and hidden devices</li>
+        <li>Global hotkeys, light and dark theme, six languages</li>
+        <li>Windows 10 and 11, 64-bit</li>
+      </ul>
+      <div class="buttons">
+        <a class="btn primary" href="https://github.com/kindtools-app/quick-pair/releases/latest">Download (free)</a>
+        <span class="btn soon" title="Waiting for Microsoft Store certification">Microsoft Store – coming soon</span>
+        <a class="btn" href="https://github.com/kindtools-app/quick-pair">Source &amp; details</a>
+      </div>
+      <p class="small">
+        <a href="https://github.com/kindtools-app/quick-pair/blob/main/PRIVACY.md">Privacy policy</a> ·
+        <a href="https://github.com/kindtools-app/quick-pair/blob/main/LICENSE">License</a> ·
+        <a href="https://github.com/kindtools-app/quick-pair/issues">Report a problem</a>
+      </p>
+    </div>
+    <div class="shot">
+      <img class="dark" src="assets/quick-pair-dark.png" alt="The Quick Pair panel with Bluetooth devices, playback and recording devices" width="380" height="697">
+      <img class="light" src="assets/quick-pair-light.png" alt="The Quick Pair panel in the light theme" width="380" height="697">
+    </div>
+  </section>
+
+  <section class="principles">
+    <div><b>Free</b><span>Every Kindtools app is free to use, at home and at work.</span></div>
+    <div><b>Private</b><span>Nothing about you or your devices leaves your computer.</span></div>
+    <div><b>Small</b><span>One job, done quickly, and out of your way.</span></div>
+  </section>
+
+  <section class="support">
+    <p>If a Kindtools app saves you time, you can buy us a coffee. <span class="heart">&#9829;</span></p>
+    <a class="btn primary" href="https://ko-fi.com/kindtools">Support on Ko-fi</a>
+  </section>
+
+  <footer class="small">
+    © 2026 Kindtools · <a href="https://github.com/kindtools-app">GitHub</a> · <a href="https://ko-fi.com/kindtools">Ko-fi</a>
+  </footer>
+</div>
+</body>
+</html>
