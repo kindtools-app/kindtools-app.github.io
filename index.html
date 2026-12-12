@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kindtools – small, free Windows tools</title>
-<meta name="description" content="Kindtools makes small, free Windows utilities with no ads and no telemetry. Quick Pair: one-click Bluetooth and audio switching from the tray. Volume Leveler: every app at the same loudness.">
+<meta name="description" content="Kindtools makes small, free Windows utilities with no ads and no telemetry. Quick Pair: one-click Bluetooth and audio switching from the tray. Volume Leveler: every app at the same loudness. Fototeka: all your photos in one fast timeline, with offline AI search.">
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <style>
   :root {
@@ -47,6 +47,9 @@
   .btn.primary { background: var(--accent); color: var(--accent-text); border-color: var(--accent); }
   .btn.soon { color: var(--muted); cursor: default; }
   .shot img { width: 100%; height: auto; display: block; }
+  .card.wide { grid-template-columns: 1fr; }
+  .card.wide .shot { max-width: none; }
+  .card.wide .shot img { border-radius: 8px; border: 1px solid var(--border); }
   .shot .light { display: none; }
   @media (prefers-color-scheme: light) { .shot .dark { display: none; } .shot .light { display: block; } }
   .small { font-size: 14px; color: var(--muted); }
@@ -85,7 +88,7 @@
       </ul>
       <div class="buttons">
         <a class="btn primary" href="https://github.com/kindtools-app/quick-pair/releases/latest">Download (free)</a>
-        <span class="btn soon" title="Waiting for Microsoft Store certification">Microsoft Store – coming soon</span>
+        <a class="btn" href="https://apps.microsoft.com/detail/9MTWZ31TKXH9">Get it from Microsoft Store</a>
         <a class="btn" href="https://github.com/kindtools-app/quick-pair">Source &amp; details</a>
       </div>
       <p class="small">
@@ -130,6 +133,39 @@
     <div class="shot">
       <img class="dark" src="assets/volume-leveler-dark.png" alt="The Volume Leveler window with five apps, their level meters and volume sliders" width="544" height="701">
       <img class="light" src="assets/volume-leveler-light.png" alt="The Volume Leveler window in the light theme" width="544" height="701">
+    </div>
+  </section>
+
+  <section class="card wide" id="fototeka">
+    <div>
+      <div class="app-title">
+        <img src="assets/fototeka.png" alt="">
+        <h2>Fototeka</h2>
+      </div>
+      <p class="tag">All your photos and videos in one fast timeline, with offline AI search.</p>
+      <ul class="features">
+        <li>Photos and videos from all your folders in one timeline, grouped by year and month; nothing is moved or imported</li>
+        <li>AI search by what is in the photo ("beach", "birthday cake"), on your computer, in many languages; the model is downloaded once</li>
+        <li>Duplicates by name and size or identical content, and series of similar shots with a hint for the best one</li>
+        <li>Automatic backup from phones, memory cards and cameras, with a free space check and a reminder</li>
+        <li>Calendar, map heatmap from GPS, favourites, albums and smart albums</li>
+        <li>HEIC photos, HEVC videos and motion photos without paid codecs</li>
+        <li>Light and dark theme, six languages, one-click updates from inside the app</li>
+        <li>Windows 10 and 11, 64-bit</li>
+      </ul>
+      <div class="buttons">
+        <a class="btn primary" href="https://github.com/kindtools-app/fototeka/releases/latest">Download (free)</a>
+        <span class="btn soon" title="Waiting for Microsoft Store certification">Microsoft Store – coming soon</span>
+        <a class="btn" href="https://github.com/kindtools-app/fototeka">Source &amp; details</a>
+      </div>
+      <p class="small">
+        <a href="https://github.com/kindtools-app/fototeka/blob/main/PRIVACY.md">Privacy policy</a> ·
+        <a href="https://github.com/kindtools-app/fototeka/blob/main/LICENSE">License</a> ·
+        <a href="https://github.com/kindtools-app/fototeka/issues">Report a problem</a>
+      </p>
+    </div>
+    <div class="shot">
+      <img src="assets/fototeka-screen.jpg" alt="Fototeka showing a year of photos grouped by month, with a calendar on the left" width="1280" height="720" loading="lazy">
     </div>
   </section>
 
