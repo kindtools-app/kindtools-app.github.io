@@ -4,212 +4,166 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kindtools – small, free Windows tools</title>
-<meta name="description" content="Kindtools makes small, free Windows utilities with no ads and no telemetry. Quick Pair: one-click Bluetooth and audio switching from the tray. Volume Leveler: every app at the same loudness. Fototeka: all your photos in one fast timeline, with offline AI search. App Bar: your favourite programs and folders in a glass bar at the top of the screen.">
+<meta name="description" content="Free Windows tools: a photo gallery with phone backup, Bluetooth and audio switching, even app volume and a program launcher. No ads.">
+<link rel="canonical" href="https://kindtools-app.github.io/">
+<link rel="alternate" hreflang="en" href="https://kindtools-app.github.io/">
+<link rel="alternate" hreflang="pl" href="https://kindtools-app.github.io/pl/">
+<link rel="alternate" hreflang="x-default" href="https://kindtools-app.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kindtools">
+<meta property="og:title" content="Kindtools – small, free Windows tools">
+<meta property="og:description" content="Free Windows tools: a photo gallery with phone backup, Bluetooth and audio switching, even app volume and a program launcher. No ads.">
+<meta property="og:url" content="https://kindtools-app.github.io/">
+<meta property="og:image" content="https://kindtools-app.github.io/assets/fototeka-screen.jpg">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="assets/favicon.png">
-<style>
-  :root {
-    --bg: #f6f7f9; --surface: #ffffff; --text: #1b1d21; --muted: #5b6270; --border: #e2e5ea;
-    --accent: #0f6cbd; --accent-text: #ffffff; --heart: #d13438;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root {
-      --bg: #16181c; --surface: #202329; --text: #eef0f3; --muted: #a3aab6; --border: #2f333b;
-      --accent: #4cc2ff; --accent-text: #0b1a24; --heart: #ff6b6b;
+<link rel="stylesheet" href="assets/site.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "Kindtools",
+      "url": "https://kindtools-app.github.io/",
+      "inLanguage": [
+        "en",
+        "pl"
+      ]
+    },
+    {
+      "@type": "Organization",
+      "name": "Kindtools",
+      "url": "https://kindtools-app.github.io/",
+      "logo": "https://kindtools-app.github.io/assets/favicon.png",
+      "sameAs": [
+        "https://github.com/kindtools-app",
+        "https://ko-fi.com/kindtools"
+      ]
     }
-  }
-  * { box-sizing: border-box; }
-  body {
-    margin: 0; background: var(--bg); color: var(--text);
-    font: 16px/1.55 "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system, sans-serif;
-  }
-  a { color: var(--accent); }
-  .wrap { max-width: 960px; margin: 0 auto; padding: 0 24px; }
-  header { padding: 56px 0 24px; }
-  .brand { font-size: 15px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin: 0 0 12px; }
-  h1 { font-size: clamp(30px, 5vw, 44px); line-height: 1.15; margin: 0 0 12px; font-weight: 600; }
-  .lead { font-size: 19px; color: var(--muted); max-width: 640px; margin: 0; }
-  .card {
-    background: var(--surface); border: 1px solid var(--border); border-radius: 12px;
-    padding: 32px; margin: 32px 0; display: grid; grid-template-columns: 1fr 260px; gap: 32px; align-items: center;
-  }
-  @media (max-width: 760px) { .card { grid-template-columns: 1fr; } .shot { max-width: 260px; } }
-  .app-title { display: flex; align-items: center; gap: 14px; margin-bottom: 8px; }
-  .app-title img { width: 56px; height: 56px; border-radius: 12px; }
-  h2 { font-size: 26px; margin: 0; font-weight: 600; }
-  .tag { color: var(--muted); margin: 0 0 16px; }
-  ul.features { padding-left: 20px; margin: 0 0 24px; }
-  ul.features li { margin: 4px 0; }
-  .buttons { display: flex; flex-wrap: wrap; gap: 10px; }
-  .btn {
-    display: inline-block; padding: 10px 18px; border-radius: 8px; text-decoration: none; font-weight: 600;
-    border: 1px solid var(--border); color: var(--text); background: transparent;
-  }
-  .btn.primary { background: var(--accent); color: var(--accent-text); border-color: var(--accent); }
-  .btn.soon { color: var(--muted); cursor: default; }
-  .shot img { width: 100%; height: auto; display: block; }
-  .card.wide { grid-template-columns: 1fr; }
-  .card.wide .shot { max-width: none; }
-  .card.wide .shot img { border-radius: 8px; border: 1px solid var(--border); }
-  .shot .light { display: none; }
-  @media (prefers-color-scheme: light) { .shot .dark { display: none; } .shot .light { display: block; } }
-  .small { font-size: 14px; color: var(--muted); }
-  .principles { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin: 8px 0 40px; }
-  .principles div { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 18px 20px; }
-  .principles b { display: block; margin-bottom: 4px; }
-  .principles span { color: var(--muted); font-size: 15px; }
-  .support { text-align: center; padding: 8px 0 48px; }
-  .support .heart { color: var(--heart); }
-  footer { border-top: 1px solid var(--border); padding: 20px 0 40px; }
-</style>
+  ]
+}
+</script>
 </head>
 <body>
 <div class="wrap">
-  <header>
-    <p class="brand">Kindtools</p>
-    <h1>Small Windows tools that save you a few clicks.</h1>
+  <nav class="top" aria-label="Site">
+    <span class="brand">Kindtools</span>
+    <a class="small" href="pl/" lang="pl" hreflang="pl">Polski</a>
+  </nav>
+
+  <main>
+  <header class="hero home">
+    <h1>Small Windows tools that save you a few clicks</h1>
     <p class="lead">Free, light and to the point. No ads, no accounts, no telemetry.</p>
+    <p class="small">All four run on Windows 10 and 11, 64-bit, in six languages.</p>
   </header>
+
+  <section class="card wide" id="fototeka">
+    <div>
+      <div class="app-title">
+        <img src="assets/fototeka.png" alt="" width="56" height="56">
+        <h2><a href="fototeka/">Fototeka</a></h2>
+      </div>
+      <p>All the photos and videos from your folders in one fast gallery, sorted by date.</p>
+      <ul>
+        <li>Copies new photos by itself when you plug in your phone (turn it on once)</li>
+        <li>Finds duplicates and always keeps one copy</li>
+        <li>Shows on a map where you take the most photos</li>
+        <li>Finds photos by description, like “beach”, without sending them to a cloud</li>
+      </ul>
+      <div class="buttons">
+        <a class="btn primary" href="https://apps.microsoft.com/detail/9PFL0DP0GBS6">Get it free from Microsoft Store</a>
+        <a class="btn" href="https://github.com/kindtools-app/fototeka/releases/latest">Download from GitHub</a>
+      </div>
+      <p class="more"><a href="fototeka/">More about Fototeka</a></p>
+    </div>
+    <a href="fototeka/" tabindex="-1" aria-hidden="true"><img class="shot" src="assets/fototeka-screen.jpg" alt="" width="1280" height="720"></a>
+  </section>
 
   <section class="card" id="quick-pair">
     <div>
       <div class="app-title">
-        <img src="assets/quick-pair.png" alt="">
-        <h2>Quick Pair</h2>
+        <img src="assets/quick-pair.png" alt="" width="56" height="56">
+        <h2><a href="quick-pair/">Quick Pair</a></h2>
       </div>
-      <p class="tag">One-click Bluetooth and audio switching from the Windows tray.</p>
-      <ul class="features">
-        <li>Connect or disconnect Bluetooth headphones and speakers with one click</li>
-        <li>Switch playback and recording devices, with volume sliders and mute</li>
-        <li>Mini bar at the screen edge with a volume knob you turn with the mouse wheel</li>
-        <li>Wi-Fi switch, battery levels, favorites, renamed and hidden devices</li>
-        <li>Global hotkeys, light and dark theme, six languages</li>
-        <li>One-click updates from inside the app, verified against the published checksum</li>
-        <li>Windows 10 and 11, 64-bit</li>
+      <p>Bluetooth, speakers, microphones and volume in one small panel by the Windows clock.</p>
+      <ul>
+        <li>Switches speakers, headphones and microphones with one click</li>
+        <li>Connects Bluetooth headphones and speakers and shows their battery level</li>
+        <li>Sets the volume and mutes the microphone, also from a mini bar at the screen edge</li>
+        <li>Turns Bluetooth and Wi-Fi on or off without opening Settings</li>
       </ul>
       <div class="buttons">
-        <a class="btn primary" href="https://github.com/kindtools-app/quick-pair/releases/latest">Download (free)</a>
-        <a class="btn" href="https://apps.microsoft.com/detail/9MTWZ31TKXH9">Get it from Microsoft Store</a>
-        <a class="btn" href="https://github.com/kindtools-app/quick-pair">Source &amp; details</a>
+        <a class="btn primary" href="https://apps.microsoft.com/detail/9MTWZ31TKXH9">Get it free from Microsoft Store</a>
+        <a class="btn" href="https://github.com/kindtools-app/quick-pair/releases/latest">Download from GitHub</a>
       </div>
-      <p class="small">
-        <a href="https://github.com/kindtools-app/quick-pair/blob/main/PRIVACY.md">Privacy policy</a> ·
-        <a href="https://github.com/kindtools-app/quick-pair/blob/main/LICENSE">License</a> ·
-        <a href="https://github.com/kindtools-app/quick-pair/issues">Report a problem</a>
-      </p>
+      <p class="more"><a href="quick-pair/">More about Quick Pair</a></p>
     </div>
-    <div class="shot">
-      <img class="dark" src="assets/quick-pair-dark.png" alt="The Quick Pair panel with Bluetooth devices, playback and recording devices" width="380" height="755">
-      <img class="light" src="assets/quick-pair-light.png" alt="The Quick Pair panel in the light theme" width="380" height="755">
-    </div>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/quick-pair-dark.png">
+      <img class="portrait" src="assets/quick-pair-light.png" alt="The Quick Pair panel with Bluetooth, playback and recording devices" width="380" height="755" loading="lazy">
+    </picture>
   </section>
 
   <section class="card" id="volume-leveler">
     <div>
       <div class="app-title">
-        <img src="assets/volume-leveler.png" alt="">
-        <h2>Volume Leveler</h2>
+        <img src="assets/volume-leveler.png" alt="" width="56" height="56">
+        <h2><a href="volume-leveler/">Volume Leveler</a></h2>
       </div>
-      <p class="tag">Every app at the same loudness, automatically.</p>
-      <ul class="features">
-        <li>Loud games, quiet videos and music are leveled toward one target loudness</li>
-        <li>Voice chat mode evens out loud and quiet people in Teams, Discord and Zoom calls</li>
-        <li>Per-app mixer with live meters, volume sliders, mute and per-app rules</li>
-        <li>Your own volumes come back on exit, and even after a crash</li>
-        <li>Light and dark theme, six languages, portable</li>
-        <li>One-click updates from inside the app, verified against the published checksum</li>
-        <li>Windows 10 and 11, 64-bit</li>
+      <p>Keeps games, videos, music and calls at a similar loudness, so you don't have to reach for the volume.</p>
+      <ul>
+        <li>Turns loud apps down and brings quiet ones back up, all by itself</li>
+        <li>Evens out loud and quiet people in Teams, Discord and Zoom calls</li>
+        <li>Gives every app its own volume slider and mute button</li>
+        <li>Brings your own volumes back when you pause or exit it</li>
       </ul>
       <div class="buttons">
-        <a class="btn primary" href="https://github.com/kindtools-app/volume-leveler/releases/latest">Download (free)</a>
-        <span class="btn soon" title="Waiting for Microsoft Store certification">Microsoft Store – coming soon</span>
-        <a class="btn" href="https://github.com/kindtools-app/volume-leveler">Source &amp; details</a>
+        <a class="btn primary" href="https://github.com/kindtools-app/volume-leveler/releases/latest">Download free from GitHub</a>
+        <span class="btn soon">Microsoft Store – coming soon</span>
       </div>
-      <p class="small">
-        <a href="https://github.com/kindtools-app/volume-leveler/blob/main/PRIVACY.md">Privacy policy</a> ·
-        <a href="https://github.com/kindtools-app/volume-leveler/blob/main/LICENSE">License</a> ·
-        <a href="https://github.com/kindtools-app/volume-leveler/issues">Report a problem</a>
-      </p>
+      <p class="more"><a href="volume-leveler/">More about Volume Leveler</a></p>
     </div>
-    <div class="shot">
-      <img class="dark" src="assets/volume-leveler-dark.png" alt="The Volume Leveler window with five apps, their level meters and volume sliders" width="544" height="701">
-      <img class="light" src="assets/volume-leveler-light.png" alt="The Volume Leveler window in the light theme" width="544" height="701">
-    </div>
-  </section>
-
-  <section class="card wide" id="fototeka">
-    <div>
-      <div class="app-title">
-        <img src="assets/fototeka.png" alt="">
-        <h2>Fototeka</h2>
-      </div>
-      <p class="tag">All your photos and videos in one fast timeline, with offline AI search.</p>
-      <ul class="features">
-        <li>Photos and videos from all your folders in one timeline, grouped by year and month; nothing is moved or imported</li>
-        <li>AI search by what is in the photo ("beach", "birthday cake"), on your computer, in many languages; the model is downloaded once</li>
-        <li>Duplicates by name and size or identical content, and series of similar shots with a hint for the best one</li>
-        <li>Automatic backup from phones, memory cards and cameras, with a free space check and a reminder</li>
-        <li>Month headers that select a whole month in one click; pick several months or years at once in the calendar</li>
-        <li>Calendar, map heatmap from GPS, favourites, albums and smart albums</li>
-        <li>Full-screen slideshow of any view, album or selection, with smooth cross-fades; videos can play in it too</li>
-        <li>HEIC photos, HEVC videos and motion photos without paid codecs</li>
-        <li>Light and dark theme, six languages, one-click updates from inside the app</li>
-        <li>Windows 10 and 11, 64-bit</li>
-      </ul>
-      <div class="buttons">
-        <a class="btn primary" href="https://github.com/kindtools-app/fototeka/releases/latest">Download (free)</a>
-        <a class="btn" href="https://apps.microsoft.com/detail/9PFL0DP0GBS6">Get it from Microsoft Store</a>
-        <a class="btn" href="https://github.com/kindtools-app/fototeka">Source &amp; details</a>
-      </div>
-      <p class="small">
-        <a href="https://github.com/kindtools-app/fototeka/blob/main/PRIVACY.md">Privacy policy</a> ·
-        <a href="https://github.com/kindtools-app/fototeka/blob/main/LICENSE">License</a> ·
-        <a href="https://github.com/kindtools-app/fototeka/issues">Report a problem</a>
-      </p>
-    </div>
-    <div class="shot">
-      <img src="assets/fototeka-screen.jpg" alt="Fototeka showing a year of photos grouped by month, with a calendar on the left" width="1280" height="720" loading="lazy">
-    </div>
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/volume-leveler-dark.png">
+      <img class="portrait" src="assets/volume-leveler-light.png" alt="The Volume Leveler window with five apps, their level meters and volume sliders" width="544" height="701" loading="lazy">
+    </picture>
   </section>
 
   <section class="card wide" id="app-bar">
     <div>
       <div class="app-title">
-        <img src="assets/app-bar.png" alt="">
-        <h2>App Bar</h2>
+        <img src="assets/app-bar.png" alt="" width="56" height="56">
+        <h2><a href="app-bar/">App Bar</a></h2>
       </div>
-      <p class="tag">Your favourite programs and folders in a glass bar that slides down from the top of the screen.</p>
-      <ul class="features">
-        <li>Move the mouse to the top edge and the bar slides down; move away and it hides. It stays out of full-screen games and videos</li>
-        <li>A smooth magnifying wave under the cursor</li>
-        <li>Add programs, shortcuts, folders, files and Start menu apps by dragging them onto the bar; drag icons to reorder</li>
-        <li>Custom names and icons, arguments, run as administrator, separators</li>
-        <li>Tiles for play / pause, next and previous track, mute sound and mute microphone</li>
-        <li>Glass opacity and tint, light and dark theme, six languages, portable, one-click updates from inside the app</li>
-        <li>Windows 10 and 11, 64-bit</li>
+      <p>Your favourite programs, folders and files in a bar that slides down when you move the mouse to the top of the screen.</p>
+      <ul>
+        <li>Starts a program or opens a folder with one click</li>
+        <li>Lets you add and arrange icons by dragging them</li>
+        <li>Controls music and mutes the microphone from the same bar</li>
+        <li>Hides by itself and stays out of full-screen games and videos</li>
       </ul>
       <div class="buttons">
-        <a class="btn primary" href="https://github.com/kindtools-app/app-bar/releases/latest">Download (free)</a>
-        <a class="btn" href="https://apps.microsoft.com/detail/9P6XR07KZ25N">Get it from Microsoft Store</a>
-        <a class="btn" href="https://github.com/kindtools-app/app-bar">Source &amp; details</a>
+        <a class="btn primary" href="https://apps.microsoft.com/detail/9P6XR07KZ25N">Get it free from Microsoft Store</a>
+        <a class="btn" href="https://github.com/kindtools-app/app-bar/releases/latest">Download from GitHub</a>
       </div>
-      <p class="small">
-        <a href="https://github.com/kindtools-app/app-bar/blob/main/PRIVACY.md">Privacy policy</a> ·
-        <a href="https://github.com/kindtools-app/app-bar/blob/main/LICENSE">License</a> ·
-        <a href="https://github.com/kindtools-app/app-bar/issues">Report a problem</a>
-      </p>
+      <p class="more"><a href="app-bar/">More about App Bar</a></p>
     </div>
   </section>
 
   <section class="principles">
-    <div><b>Free</b><span>Every Kindtools app is free to use, at home and at work.</span></div>
-    <div><b>Private</b><span>Nothing about you or your devices leaves your computer.</span></div>
-    <div><b>Small</b><span>One job, done quickly, and out of your way.</span></div>
+    <div><h2>Free</h2><p>Every Kindtools app is free to use, at home and at work.</p></div>
+    <div><h2>Private</h2><p>Your files and settings stay on your computer.</p></div>
+    <div><h2>Small</h2><p>One job, done quickly, and out of your way.</p></div>
   </section>
 
   <section class="support">
-    <p>If a Kindtools app saves you time, you can buy us a coffee. <span class="heart">&#9829;</span></p>
-    <a class="btn primary" href="https://ko-fi.com/kindtools">Support on Ko-fi</a>
+    <p>If a Kindtools app saves you time, you can buy us a coffee.</p>
+    <a class="btn" href="https://ko-fi.com/kindtools">Support on Ko-fi</a>
   </section>
+  </main>
 
   <footer class="small">
     © 2026 Kindtools · <a href="https://github.com/kindtools-app">GitHub</a> · <a href="https://ko-fi.com/kindtools">Ko-fi</a>
