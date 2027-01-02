@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prywatność w programach Kindtools</title>
+<meta name="description" content="Co programy Kindtools zapisują na Twoim komputerze i kiedy łączą się z internetem. Fototeka, PDF Center, Quick Pair, App Bar i Volume Leveler.">
+<link rel="canonical" href="https://kindtools-app.github.io/pl/prywatnosc/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kindtools">
+<meta property="og:title" content="Prywatność w programach Kindtools">
+<meta property="og:description" content="Co programy Kindtools zapisują na Twoim komputerze i kiedy łączą się z internetem.">
+<meta property="og:url" content="https://kindtools-app.github.io/pl/prywatnosc/">
+<meta property="og:image" content="https://kindtools-app.github.io/assets/favicon.png">
+<meta property="og:locale" content="pl_PL">
+<meta name="twitter:card" content="summary">
+<link rel="icon" type="image/png" href="../../assets/favicon.png">
+<link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body>
+<div class="wrap">
+  <nav class="top" aria-label="Strona">
+    <a class="brand" href="../">Kindtools</a>
+  </nav>
+
+  <main>
+    <header class="hero">
+      <h1>Prywatność w programach Kindtools</h1>
+      <p class="lead">Nie zbieramy Twoich danych. W naszych programach nie ma kont, reklam, statystyk ani śledzenia, a zdjęcia, dokumenty i ustawienia zostają na Twoim komputerze.</p>
+      <p class="small">Stan na 2 stycznia 2027. To skrót po polsku, a pełne polityki prywatności są po angielsku przy każdym programie.</p>
+    </header>
+
+    <div class="tasks">
+      <section class="task">
+        <h2>Kiedy programy łączą się z internetem</h2>
+        <div>
+          <p><b>Aktualizacje w wersjach z GitHuba.</b> Programy raz dziennie pytają GitHuba o numer najnowszej wersji, a Fototeka także przy każdym uruchomieniu. GitHub widzi wtedy Twój adres IP oraz nazwę i wersję programu. Nowa wersja pobierze się dopiero, gdy się na to zgodzisz, a samo sprawdzanie możesz wyłączyć.</p>
+          <p><b>Aktualizacje w wersjach z Microsoft Store.</b> Zajmuje się nimi Sklep. Tylko Fototeka sama pyta Sklep na Twoim komputerze, czy jest nowa wersja, i to też możesz wyłączyć.</p>
+          <p><b>Mapa i wyszukiwanie w Fototece.</b> Fototeka pobiera też tło mapy i model do wyszukiwania. Opisujemy to niżej.</p>
+          <p><b>Linki.</b> Linki do naszej strony, GitHuba czy Ko-fi otwierają się w przeglądarce. Te strony mają własne zasady prywatności.</p>
+        </div>
+      </section>
+
+      <section class="task" id="fototeka">
+        <h2>Fototeka</h2>
+        <div>
+          <p>Zdjęcia i słowa, których szukasz, nie są nigdzie wysyłane. Na komputerze Fototeka trzyma listę folderów, ustawienia, albumy, ulubione, miniatury i katalog zdjęć. W katalogu są ścieżki plików, daty, model aparatu i położenie GPS, jeśli zdjęcie je ma.</p>
+          <p><b>Mapa.</b> Gdy ją otwierasz, tło pobiera się z OpenStreetMap. OpenStreetMap widzi Twój adres IP i oglądany obszar, a to często okolica, w której powstały zdjęcia. Samych zdjęć ani ich dokładnego położenia nie dostaje.</p>
+          <p><b>Wyszukiwanie po opisie.</b> Działa na Twoim komputerze. Potrzebuje modelu (ok. 225 MB), który za Twoją zgodą pobiera się raz z GitHuba. GitHub widzi wtedy adres IP oraz nazwę i wersję programu.</p>
+          <p>Okno programu wyświetla Microsoft Edge WebView2, część Windows. Jeśli WebView2 zbiera własne dane diagnostyczne, decydują o tym ustawienia prywatności Windows i zasady Microsoftu.</p>
+          <p><a href="https://github.com/kindtools-app/fototeka/blob/main/PRIVACY.md">Pełna polityka Fototeki (po angielsku)</a></p>
+        </div>
+      </section>
+
+      <section class="task" id="pdf-center">
+        <h2>PDF Center</h2>
+        <div>
+          <p>Dokumenty otwierasz, zmieniasz i zapisujesz na swoim komputerze. Tekst ze skanów też jest rozpoznawany na miejscu, przez Windows. Haseł do plików PDF program nie zapisuje.</p>
+          <p><b>Podpisy.</b> Program pamięta podpisy, które postanowisz zachować. Nie są zaszyfrowane, więc może ich użyć każdy, kto ma dostęp do Twojego konta Windows. Każdy możesz usunąć w oknie podpisu.</p>
+          <p><b>Twoje dane i pieczątki.</b> Są zapisywane tylko wtedy, gdy je wpiszesz, i możesz je zaszyfrować swoim kontem Windows. W wersji przenośnej szyfrowanie jest na początku wyłączone.</p>
+          <p><b>Półka.</b> Zagląda tylko do folderów, które wybierzesz, i do dokumentów, które otwierasz. Podgląd pierwszej strony i tekst dokumentów z półki są zawsze zaszyfrowane.</p>
+          <p>Program pamięta też listę ostatnio otwieranych plików. Wyczyścisz ją w menu Plik.</p>
+          <p><a href="https://github.com/kindtools-app/pdf-center/blob/main/PRIVACY.md">Pełna polityka PDF Center (po angielsku)</a></p>
+        </div>
+      </section>
+
+      <section class="task" id="quick-pair">
+        <h2>Quick Pair</h2>
+        <div>
+          <p>Quick Pair odczytuje z Windows listę urządzeń Bluetooth i audio, żeby je pokazać i przełączać. Na komputerze zapisuje ustawienia, na przykład ulubione i ukryte urządzenia, ich nazwy i skróty klawiszowe.</p>
+          <p>Jeśli działa też Volume Leveler, Quick Pair pokazuje programy, które odtwarzają dźwięk. Oba porozumiewają się tylko w obrębie Twojego komputera i możesz to wyłączyć.</p>
+          <p><a href="https://github.com/kindtools-app/quick-pair/blob/main/PRIVACY.md">Pełna polityka Quick Pair (po angielsku)</a></p>
+        </div>
+      </section>
+
+      <section class="task" id="app-bar">
+        <h2>App Bar</h2>
+        <div>
+          <p>App Bar zapisuje na komputerze wygląd paska oraz to, co na nim masz: nazwy, ikony i ścieżki programów, folderów i plików. Gdy klikniesz folder, pokazuje listę tego, co jest w środku, ale jej nie zapisuje i nie czyta zawartości plików.</p>
+          <p>Jeśli wyeksportujesz pasek do pliku, będą w nim ścieżki z Twojego komputera. Zajrzyj do niego, zanim komuś go wyślesz.</p>
+          <p><a href="https://github.com/kindtools-app/app-bar/blob/main/PRIVACY.md">Pełna polityka App Bar (po angielsku)</a></p>
+        </div>
+      </section>
+
+      <section class="task" id="volume-leveler">
+        <h2>Volume Leveler</h2>
+        <div>
+          <p>Volume Leveler mierzy, jak głośno gra każdy program, i zmienia jego głośność w Windows. Dźwięku nie nagrywa, nie zapisuje i nie wysyła.</p>
+          <p>Na komputerze zapisuje ustawienia, w tym wybory dla poszczególnych programów, i ich wcześniejszą głośność, żeby przywrócić ją po awarii.</p>
+          <p><a href="https://github.com/kindtools-app/volume-leveler/blob/main/PRIVACY.md">Pełna polityka Volume Leveler (po angielsku)</a></p>
+        </div>
+      </section>
+
+      <section class="task">
+        <h2>Dzienniki błędów</h2>
+        <div>
+          <p>Każdy program prowadzi na Twoim komputerze plik z komunikatami technicznymi, który pomaga znaleźć przyczynę błędu. Mogą w nim być nazwy plików, programów lub urządzeń. Programy nigdzie go nie wysyłają, więc jeśli dołączasz go do zgłoszenia, najpierw do niego zajrzyj.</p>
+        </div>
+      </section>
+
+      <section class="task">
+        <h2>Pytania</h2>
+        <div>
+          <p>Napisz na GitHubie, w zgłoszeniach wybranego programu:
+            <a href="https://github.com/kindtools-app/fototeka/issues">Fototeka</a>,
+            <a href="https://github.com/kindtools-app/pdf-center/issues">PDF Center</a>,
+            <a href="https://github.com/kindtools-app/quick-pair/issues">Quick Pair</a>,
+            <a href="https://github.com/kindtools-app/app-bar/issues">App Bar</a>,
+            <a href="https://github.com/kindtools-app/volume-leveler/issues">Volume Leveler</a>.
+            Zgłoszenia są publiczne, więc nie wklejaj tam prywatnych danych.</p>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="small">
+    © 2026 Kindtools · <a href="../">Wszystkie programy Kindtools</a> · <a href="https://github.com/kindtools-app">GitHub</a> · <a href="https://ko-fi.com/kindtools">Ko-fi</a>
+  </footer>
+</div>
+</body>
+</html>
